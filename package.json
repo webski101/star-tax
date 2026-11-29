@@ -1,0 +1,13 @@
+{
+  "name": "star-tax",
+  "private": true,
+  "version": "1.0.0",
+  "description": "The Star Tax: a data-driven account of Dallas Cowboys fan misery since 2000.",
+  "license": "MIT",
+  "scripts": {
+    "data": "python3 pipeline/build.py",
+    "dev": "npm --prefix web run dev",
+    "build": "npm --prefix web install && npm --prefix web run build",
+    "preview": "npm --prefix web run preview"
+  }
+}

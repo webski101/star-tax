@@ -1,0 +1,9 @@
+node_modules/
+web/dist/
+web/node_modules/
+.vercel
+.DS_Store
+*.log
+pipeline/data/games.csv
+pipeline/data/pbp_summary.json
+pipeline/data/dallas_curves.json
