@@ -126,7 +126,7 @@ export default function App() {
           <span>Tax.</span>
         </h1>
         <p className="hero-sub">
-          America’s Team has been a regular-season business and an January debtor since 2000. This is the receipt, built from every official NFL game in that span, the betting market’s preseason numbers, and play-by-play win probability.
+          America’s Team has been a regular-season business and a January debtor since 2000. This is the receipt, built from every official NFL game in that span, the betting market’s preseason numbers, and play-by-play win probability.
         </p>
         <Clock iso={h.last_super_bowl.date} />
         {tg26 && (
