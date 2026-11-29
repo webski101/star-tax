@@ -2,7 +2,7 @@
 
 A public, open-source web app that measures how miserable it has been to be a Dallas Cowboys fan since 2000.
 
-**Live:** [https://star-tax.vercel.app](https://star-tax.vercel.app)
+**Live:** [https://the-star-tax.vercel.app](https://the-star-tax.vercel.app)
 
 Dallas is not the worst team in football. That is the problem. From 2000 through 2025 the Cowboys went 224–196–1 in the regular season, reached the playoffs 10 times, and won four January games. A typical NFL franchise with the same regular-season win totals would have reached **3.7 conference championship games** and **1.56 Super Bowls**. Dallas reached **zero**. That gap — the Hope Tax — is the largest in the league.
 
